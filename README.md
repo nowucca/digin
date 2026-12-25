@@ -2,6 +2,8 @@
 
 Scrape, cluster, and visualize your LinkedIn saved posts.
 
+> **Paused (December 2026).** No further development is planned. The code and open issues stay as they are. The last run was in June 2026 (697 posts). Sync drives a browser on LinkedIn, and LinkedIn's user agreement bars automated collection, so run it rarely, if at all.
+
 DigIn transforms your LinkedIn saved posts from a disorganized pile into clustered, searchable, exportable knowledge. It uses Claude to intelligently group related posts by topic.
 
 ![Treemap visualization](docs/images/treemap-claude.png)
